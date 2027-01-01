@@ -8,35 +8,32 @@ Whether you're looking for the original Naruto Senki experience or exploring mod
 
 ---
 
-## ✨ Features
+## Features
 
-- 📥 **Game Downloads**
+- 📥 **Game Downloads:**
   Browse and download available Naruto Senki versions.
 
-- 🔥 **Popular Downloads**
+- 🔥 **Popular Downloads:**
   Discover popular and trending game releases.
 
-- 🆕 **Latest Releases**
+- 🆕 **Latest Releases:**
   Stay updated with newly published versions and modifications.
 
-- 🎮 **Exclusive Versions**
+- 🎮 **Exclusive Versions:**
   Explore modified Naruto Senki games and community releases.
 
-- 👤 **Creator Profiles**
+- 👤 **Creator Profiles:**
   View profiles and discover content from different creators.
 
-- 📱 **Mobile-Friendly Interface**
+- 📱 **Mobile-Friendly Interface:**
   Enjoy a clean, modern, and responsive browsing experience.
 
-- 💬 **Community Features**
+- 💬 **Community Features:**
   Connect with other players through posts, discussions, and comments.
-
-- 🚀 **More Features Coming**
-  Shinobix continues to evolve with more features and improvements.
 
 ---
 
-## 📱 About Shinobix
+## About Shinobix
 
 Shinobix aims to bring the Naruto Senki downloading experience into a more organized and accessible platform.
 
@@ -46,7 +43,7 @@ Our goal is to make game discovery simple, convenient, and enjoyable for the Nar
 
 ---
 
-## 📲 Installation
+## Installation
 
 1. Open the official Shinobix platform on your Android device.
 2. Browse the available Naruto Senki versions.
@@ -59,7 +56,7 @@ Our goal is to make game discovery simple, convenient, and enjoyable for the Nar
 
 ---
 
-## 🛠️ Platform
+## App Information
 
 | Information  | Details              |
 | ------------ | -------------------- |
@@ -73,7 +70,7 @@ Our goal is to make game discovery simple, convenient, and enjoyable for the Nar
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [x] Modern homepage interface
 - [x] Naruto Senki download listings
@@ -89,7 +86,7 @@ Our goal is to make game discovery simple, convenient, and enjoyable for the Nar
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 Shinobix is an independent fan-made platform and is not officially affiliated with, endorsed by, or associated with Naruto, Bandai Namco, CyberConnect2, or the original Naruto Senki developers.
 
@@ -99,7 +96,7 @@ Game modifications and downloadable files may be created or distributed by indep
 
 ---
 
-## 🤝 Community & Contributions
+## Community & Contributions
 
 We welcome Naruto Senki fans, creators, and developers who want to contribute to the Shinobix community.
 
@@ -113,7 +110,7 @@ You can help by:
 
 ---
 
-## 📬 Connect With Shinobix
+## Connect With Us
 
 Stay connected and discover what's new.
 
