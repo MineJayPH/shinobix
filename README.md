@@ -6,14 +6,6 @@
 
 Whether you're looking for the original Naruto Senki experience or exploring modified versions, Shinobix makes discovering your next game easier.
 
-\<p align="center">
-&#x20; \<img src="YOUR_LOGO_URL_HERE" width="120" alt="Shinobix Logo">
-\</p>
-
-\<p align="center">
-&#x20; \<b>DISCOVER. DOWNLOAD. PLAY.\</b>
-\</p>
-
 ---
 
 ## ✨ Features
@@ -77,7 +69,7 @@ Our goal is to make game discovery simple, convenient, and enjoyable for the Nar
 | Main Content | Naruto Senki         |
 | Content Type | Games, Mods, Updates |
 | Interface    | Mobile-Friendly      |
-| Status       | Ongoing Development  |
+| Status       | Ongoing Redevelopment  |
 
 ---
 
@@ -128,6 +120,4 @@ Stay connected and discover what's new.
 - **Website:** [Visit Shinobix](https://shinobi.xo.je)
 - **GitHub:** [Shinobix Repository](https://github.com/MineJayPH/shinobix)
 
---
 
-\<p align="center">   \<b>🍥 SHINOBIX\</b>\<br>   Made for the Naruto Senki Community.   \<br>\<br>   \<i>Discover more. Download more. Play more.\</i> \</p>
